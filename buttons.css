@@ -1,0 +1,96 @@
+/*Button Animations */
+
+.btn {
+    display: inline-block;
+    border: 8px solid black;
+    background-color:  rgb(15, 125, 15);
+    color: black;
+    padding: 10x 2%;
+    font-size: 1.7083vw;
+    cursor: pointer;
+    border-radius: 25px;
+    border-width: 5px;
+    transition: transform 2s ease 0s;
+    font-weight: bold;
+}
+
+/* Redpill Button */
+.redpill-button {
+    border-color:  red;
+    background-color: black;
+    color: red;
+    text-shadow: 0px 0px 10px black, 0 0 10px red, 0 0 10px red;
+    box-shadow: 0 0 16px 0 white, 0 6px 20px 0 rgb(255, 1, 1);
+}
+
+.redpill-button:hover  {
+    background-color: red;
+    color: white;
+    border-color: red;
+    transform: rotate(-360deg);
+    
+}
+
+/* Bluepill Button */
+.bluepill-button {
+    border-color: blue;
+    background-color: black;
+    color: blue;
+    text-shadow: 0px 0px 10px black, 0 0 10px blue, 0 0 10px blue;
+    box-shadow: 0 0 16px 0 white, 0 6px 20px 0 blue;
+}
+
+.bluepill-button:hover {
+    background-color: blue;
+    color: white;
+    border-color: blue;
+    transform: rotate(360deg);
+    
+}
+
+/* Choose Button */
+.choose-button {
+    border-color: rgb(15, 125, 15);
+    color: white;
+    background-color: black;
+    text-shadow: 0px 0px 5px black, 0 0 50px white, 0 0 10px white;
+}
+
+.choose-button:hover {
+    background-color: rgb(15, 125, 15);
+    color: white;
+    transform: rotate(360deg);
+}
+
+.btn1 {
+    display: inline-block;
+    border: 8px solid black;
+    background-color: rgb(15, 125, 15);
+    color: black;
+    padding: 10x 8%;
+    font-size: 1.7083vw;
+    cursor: pointer;
+    border-radius: 25px;
+    border-width: 5px;
+    transition: transform 2s ease 0s;
+    font-weight: bold;
+}
+
+.wiki-button {
+    border-color: rgb(15, 125, 15);
+    color: white;
+    background-color: black;
+    text-shadow: 0px 0px 5px black, 0 0 50px white, 0 0 10px white;
+    
+}
+
+.wiki-button:hover {
+    background-color: rgb(15, 125, 15);
+    color: white;
+    transform: rotate(360deg);
+}
+
+
+
+
+

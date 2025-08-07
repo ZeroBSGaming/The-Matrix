@@ -1,0 +1,55 @@
+h1 {
+    font-family: "Lucida Console", "Courier", monospace;    
+}
+
+.matrix {
+    font-size: 3.75vw; color: rgb(15, 125, 15); 
+    background-color: black; 
+    border:10px double rgb(15, 125, 15);
+    padding:1%; 
+    border-radius: 50px;
+    font-weight: bold;
+}
+.choice {
+    font-size: 1.9083vw; 
+    color: rgb(15, 125, 15); 
+    background-color:black; 
+    border:10px double rgb(15, 125, 15);
+    padding:1%;
+    border-radius: 50px;
+    font-weight: bold;
+    inline-size: 50ch;
+    text-shadow: 0px 0px 5px black, 0 0 50px white, 0 0 10px white;
+    
+}
+
+.bluepill {
+    font-size: 1.9083vw; 
+    color: rgb(63, 75, 243); 
+    background-color: black; 
+    border:10px double blue;
+    padding:1%; 
+    font-family: "Lucida Console", "Courier", monospace;
+        border-radius: 50px;
+    font-weight: bold;
+    margin-block-end: 1em;
+    inline-size: 60ch;
+    text-shadow: 0px 0px 5px black, 0 0 50px red, 0 0 10px red;
+}
+
+.redpill {
+    font-size: 1.9083vw; 
+    color: rgb(235, 2, 2); 
+    background-color: black; 
+    border:10px double red;
+    padding:1%;
+    font-family: "Lucida Console", "Courier", monospace;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-block-end: 1em;
+    inline-size: 60ch;
+    text-shadow: 0px 0px 5px black, 0 0 50px blue, 0 0 10px blue;
+}
+
+
+

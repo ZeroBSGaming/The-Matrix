@@ -1,0 +1,18 @@
+.rabbithole {
+    border-radius: 50%;
+    border-color: rgb(15, 125, 15);
+    border: 8px solid rgb(15, 125, 15);
+    box-shadow: 0 0 25px 0 rgb(15, 125, 15), 0 0 20px 0 white;
+}
+
+.bed {
+    border-radius: 50px;
+}
+
+.matrix-header {
+    border-radius: 20px;
+}
+
+.matrix-code {
+    display: block;
+}
